@@ -1,0 +1,1 @@
+{"bundle":"t001_windeap_macro","source_file":"win4deap/WinDEAP.sas","source_blob_sha":"03ab7f91a6d6aee6caa9d9ec7119947d6509a012","source_commit":"681dee6f01af00d179c8ed006df83be903f2df8d","notes":"WinDeap macro and its bundled 5-DMU example; only the output path in %let path= redirected to the working directory."}
